@@ -1,6 +1,6 @@
 # AI Data Analysis Projects (Gemini + Groq) 🚀
 
-> **Inspiration:** This repository was inspired by [geminibyexample.com](https://geminibyexample.com/), which provides many more hands-on examples and annotated code for using Gemini models. You can refer to that site for additional useful examples and learning resources.  (By using AI Assisted Tools)
+> **Inspiration:** This repository was inspired by [geminibyexample.com](https://geminibyexample.com/), which provides many more hands-on examples and annotated code for using Gemini models. You can refer to that site for additional useful examples and learning resources.  (NB: All files was created by using AI Assisted Tools)
 
 This repository contains Python code samples demonstrating how to use both Google's Gemini AI API and Groq API for various tasks including:
 
